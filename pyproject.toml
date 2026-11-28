@@ -29,7 +29,11 @@ Issues = "https://github.com/gluap/pyess/issues"
 
 [project.optional-dependencies]
 test = [
-          'tox', 'pytest'
+          'tox', 'pytest',
+    'wheel',
+    'pytest-vcr',
+    'pytest-mock',
+    'pytest-asyncio'
 ]
 
 
