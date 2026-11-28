@@ -8,7 +8,7 @@ import aiohttp.client_exceptions
 from aiomqtt import Client
 import aiomqtt.error
 
-from distutils.util import strtobool
+from pyess.utils import strtobool
 
 from pyess.aio_ess import ESS
 from pyess.ess import autodetect_ess
